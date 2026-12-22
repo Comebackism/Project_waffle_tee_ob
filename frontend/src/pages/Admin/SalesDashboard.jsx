@@ -8,7 +8,7 @@ import BackofficeLayout from '../../layouts/BackofficeLayout';
 import Flatpickr from 'react-flatpickr';
 import 'flatpickr/dist/themes/light.css';
 import { Thai } from 'flatpickr/dist/l10n/th.js';
-import './CashierDashboard.css';
+import './SalesDashboard.css';
 import { apiFetch, API_BASE, resolveImage } from '../../utils/api';
 
 
@@ -22,7 +22,7 @@ const ROLE_COLORS = {
 };
 const DEFAULT_COLORS = ['#4f46e5', '#10b981', '#f59e0b', '#ef4444', '#ec4899'];
 
-export default function CashierDashboard() {
+export default function SalesDashboard() {
   const navigate = useNavigate();
   const [stats, setStats] = useState(null);
   const [loading, setLoading] = useState(true);

@@ -9,17 +9,17 @@ import Cart from './pages/Customer/Cart';
 import Checkout from './pages/Customer/Checkout';
 import OrderStatus from './pages/Customer/OrderStatus';
 import CashWaiting from './pages/Customer/CashWaiting';
-import CashierDashboard from './pages/Cashier/CashierDashboard';  // Now Admin-only dashboard
+import SalesDashboard from './pages/Admin/SalesDashboard';  // Admin-only sales dashboard
 import CashierOrders from './pages/Cashier/CashierOrders';
 import KitchenKDS from './pages/Kitchen/KitchenKDS';
 import AdminDashboard from './pages/Admin/AdminDashboard';
 import TableManager from './pages/Cashier/TableManager';
 import InventoryManagement from './pages/Shared/InventoryManagement';
 import MenuManagement from './pages/Shared/MenuManagement';
-import ProtectedRoute from './components/ProtectedRoute';
+import ProtectedRoute from './components/common/ProtectedRoute';
 import MyOrders from './pages/Customer/MyOrders';
 import Login from './pages/Login/Login';
-import ErrorBoundary from './components/ErrorBoundary';
+import ErrorBoundary from './components/common/ErrorBoundary';
 
 // สร้างคีย์ระบุท็อปปิ้งของรายการ (ชนิด + จำนวน) เพื่อใช้เทียบว่ารายการเหมือนกันหรือไม่
 const toppingsKey = (item) =>
@@ -353,7 +353,7 @@ export default function App() {
       } />
       <Route path="/admin/dashboard" element={
         <ProtectedRoute allowedRoles={['R01']}>
-          <CashierDashboard />
+          <SalesDashboard />
         </ProtectedRoute>
       } />
 

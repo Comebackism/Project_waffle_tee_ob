@@ -132,24 +132,28 @@ project-pos/
 │   ├── middleware/authMiddleware.js  # ตรวจสอบ JWT Token
 │   ├── routes/                   # กำหนด Endpoint APIs
 │   ├── SQL/                      # ไฟล์สำรอง/สคริปต์ฐานข้อมูล (ไม่ขึ้น Git)
-│   ├── public/images/            # พื้นที่จัดเก็บไฟล์รูปภาพ (ไม่ขึ้น Git)
+│   ├── public/images/            # พื้นที่จัดเก็บไฟล์รูปภาพ (ไม่ขึ้น Git ยกเว้น .gitkeep)
+│   ├── .env.example              # ตัวอย่างการตั้งค่า Environment Variables ของ Backend
 │   └── server.js                 # จุดเริ่มต้นการทำงานของ Backend
 │
 ├── frontend/                     # เว็บแอปพลิเคชัน (React + Vite)
+│   ├── public/                   # ไฟล์สาธารณะ (logo.jpg)
 │   ├── src/
-│   │   ├── components/           # ส่วนกลาง (Navbar, BottomNavbar, FoodCard, ReceiptSlip, ProtectedRoute, ErrorBoundary)
+│   │   ├── components/           # ส่วนกลาง (Navbar, BottomNavbar, FoodCard, ReceiptSlip)
+│   │   │   └── common/           # ErrorBoundary.jsx, ProtectedRoute.jsx
 │   │   ├── layouts/              # โครงสร้างหน้าเว็บ (CustomerLayout, BackofficeLayout)
 │   │   ├── pages/
 │   │   │   ├── Customer/         # Home, ProductDetail, Cart, Checkout, CashWaiting, OrderStatus, MyOrders
-│   │   │   ├── Cashier/          # CashierOrders, TableManager, CashierDashboard (แดชบอร์ด แอดมินเท่านั้น)
+│   │   │   ├── Cashier/          # CashierOrders, TableManager
 │   │   │   ├── Kitchen/          # KitchenKDS (หน้าจอ KDS)
-│   │   │   ├── Admin/            # AdminDashboard (จัดการพนักงาน)
+│   │   │   ├── Admin/            # AdminDashboard (จัดการพนักงาน), SalesDashboard.{jsx,css} (แดชบอร์ดยอดขาย)
 │   │   │   ├── Shared/           # InventoryManagement, MenuManagement
 │   │   │   └── Login/            # เข้าสู่ระบบ + เลือกเครื่อง POS
-│   │   ├── styles/               # ตัวแปรและสไตล์ส่วนกลาง
+│   │   ├── styles/               # ตัวแปรและสไตล์ส่วนกลาง (global.css, variables.css)
 │   │   ├── utils/api.js          # apiFetch (แนบ JWT), API_BASE, resolveImage
 │   │   ├── App.jsx               # กำหนดเส้นทาง (Routes) ทั้งหมด
 │   │   └── main.jsx
+│   ├── .env.example              # ตัวอย่างการตั้งค่า Environment Variables ของ Frontend
 │   ├── vercel.json               # ค่าตั้งต้นสำหรับ Deploy บน Vercel
 │   └── package.json
 │
